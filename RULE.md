@@ -11,7 +11,7 @@
 ### 2. 협업 전략
 
 1. 브랜치 구조
-![Untitled Diagram drawio](https://user-images.githubusercontent.com/95578975/161510026-f4ce0cdb-c8e1-4d4f-b70c-a45621484751.png)
+![Untitled Diagram drawio](https://user-images.githubusercontent.com/95578975/161547708-01be42bf-1137-447a-bd84-7855cbc2b0bb.png)
 
 2. 브랜치 Naming Convention
 
