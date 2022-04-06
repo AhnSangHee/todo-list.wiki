@@ -8,5 +8,9 @@
 - [x] (가능하다면) 네트워크 학습하기
 
 ### 04/06 (수) 까지 해올 것
-- [ ] UIStackView에 UILabel 표시되지 않는 문제 해결해보기
-- [ ] AutoLayout 공부하기
+- [x] UIStackView에 UILabel 표시되지 않는 문제 해결해보기
+- [x] AutoLayout 공부하기
+    
+### 04/07 (목)에 할 것 
+- [ ] 헤더 뷰 구현
+- [ ] 메모 뷰 구현
